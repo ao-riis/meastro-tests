@@ -3,11 +3,10 @@
 appId: com.datacaliper.dedrone
 ---
 - launchApp
-- tapOn: Full URL (including https://)
-- inputText: https://defenderapp.dedrone.com/login
-- tapOn: Enter username
-- inputText: nonitar_example
-- tapOn: Enter password
-- inputText: password
-- tapOn:
-    point: 86%,42%
+#Enter Attack Library Credentials
+- inputText: ":/://https://defenderapp.dedrone.com/login"
+- tapOn: "Enter username"
+- inputText: "nonitar_example"
+- tapOn: "Enter password"
+- inputText: "password"
+
